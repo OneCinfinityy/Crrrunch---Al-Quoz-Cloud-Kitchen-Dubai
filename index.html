@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crrrunch - Al Quoz Cloud Kitchen | Crispy Classics &amp; Group Packs in Al Quoz, Dubai</title>
+  <meta name="description" content="Crrrunch - Al Quoz Cloud Kitchen located at inside Smart cloud kitchen, park infront of cafe rider - Al Quoz Ind.third - Al Quoz - Dubai - United Arab Emirates. Signature crunch classics, sides & combos, and event & bulk packs." />
+  <meta name="keywords" content="Crrrunch - Al Quoz Cloud Kitchen, Al Quoz Cloud Kitchen, Crispy Chicken & Burgers Al Quoz, Group Orders Dubai, Smart cloud kitchen Al Quoz" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Crrrunch - Al Quoz Cloud Kitchen | Al Quoz, Dubai" />
+  <meta property="og:description" content="Bold crispy classics, sides & combos, and bulk event packs crafted fresh in Al Quoz Ind.third, Dubai." />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="en_AE" />
+
+  <!-- Local SEO JSON-LD FoodEstablishment Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "Crrrunch - Al Quoz Cloud Kitchen",
+    "description": "Cloud kitchen specializing in signature crunch classics, loaded sides & combos, and event & bulk meal packs in Al Quoz, Dubai.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "inside Smart cloud kitchen, park infront of cafe rider - Al Quoz Ind.third",
+      "addressLocality": "Al Quoz",
+      "addressRegion": "Dubai",
+      "addressCountry": "AE"
+    },
+    "areaServed": "Al Quoz, Dubai, United Arab Emirates",
+    "servesCuisine": ["Crispy Fried Chicken", "Artisan Smash & Crunch Burgers", "Loaded Sides", "Group Catering Packs"],
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            slateDark: {
+              950: '#090d16',
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+            },
+            crunch: {
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 3D Perspective & Depth Layering */
+    .perspective-stage {
+      perspective: 1200px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      will-change: transform;
+    }
+
+    .tilt-layer-mid {
+      transform: translateZ(24px);
+    }
+
+    .tilt-layer-top {
+      transform: translateZ(44px);
+    }
+
+    /* Glassmorphic Card Styling */
+    .glass-card {
+      background: rgba(30, 41, 59, 0.65);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(251, 191, 36, 0.16);
+    }
+
+    /* Ambient Golden Glow */
+    .golden-orb {
+      background: radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.2), rgba(15, 23, 42, 0) 70%);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slateDark-950 text-slate-100 font-sans antialiased selection:bg-crunch-400 selection:text-slateDark-950 overflow-x-hidden">
+
+  <!-- Ambient Background Depth -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-36 -right-28 w-[560px] h-[560px] rounded-full golden-orb"></div>
+    <div class="absolute top-1/2 -left-40 w-[500px] h-[500px] rounded-full golden-orb opacity-70"></div>
+  </div>
+
+  <!-- 1. Sticky Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slateDark-900/85 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5 gap-3">
+        <!-- Exact Business Name & Emblem -->
+        <a href="#" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-crunch-400 via-crunch-500 to-orange-600 flex items-center justify-center shadow-lg shadow-amber-500/25 shrink-0 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-slateDark-950" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <span class="block text-sm sm:text-base lg:text-lg font-extrabold tracking-tight text-white truncate">
+              Crrrunch - Al Quoz Cloud Kitchen
+            </span>
+            <span class="block text-[11px] font-semibold uppercase tracking-widest text-crunch-400 truncate">
+              Al Quoz Ind.third • Dubai, UAE
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300 shrink-0" aria-label="Primary Navigation">
+          <a href="#menu-highlights" class="hover:text-crunch-400 transition-colors">Menu Highlights</a>
+          <a href="#al-quoz-kitchen" class="hover:text-crunch-400 transition-colors">Al Quoz Kitchen</a>
+          <a href="#group-orders" class="hover:text-crunch-400 transition-colors">Group Orders</a>
+          <a href="#contact" class="hover:text-crunch-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-crunch-400 to-crunch-500 text-slateDark-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-amber-500/25 hover:brightness-110 active:scale-[0.98] transition-all">
+            <span>Order or Inquire</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Open Navigation Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-slateDark-800 border border-white/10 text-slate-200 hover:text-crunch-400 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-white/10 space-y-2">
+        <a href="#menu-highlights" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slateDark-800 hover:text-crunch-400">Menu Highlights</a>
+        <a href="#al-quoz-kitchen" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slateDark-800 hover:text-crunch-400">Al Quoz Kitchen</a>
+        <a href="#group-orders" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slateDark-800 hover:text-crunch-400">Group Orders</a>
+        <a href="#contact" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slateDark-800 hover:text-crunch-400">Contact</a>
+        <a href="#contact" class="block text-center mt-2 px-4 py-3 rounded-xl bg-gradient-to-r from-crunch-400 to-crunch-500 text-slateDark-950 font-extrabold text-sm">
+          Order or Inquire
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- 2. Hero Section with 3D-Layered Featured Dish Showcase Card -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Left Hero Text -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card text-xs sm:text-sm font-semibold text-crunch-300">
+              <span class="w-2 h-2 rounded-full bg-crunch-400 animate-ping"></span>
+              <span>Smart Cloud Kitchen • Al Quoz Ind.third • Dubai</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.08]">
+              Golden, Crispy &amp; Built for Serious <span class="text-transparent bg-clip-text bg-gradient-to-r from-crunch-300 via-crunch-400 to-orange-500">Crrrunch</span> in Al Quoz.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+              Crafted fresh inside Smart cloud kitchen in <strong class="text-white font-semibold">Al Quoz Ind.third, Dubai</strong>, <strong class="text-white font-semibold">Crrrunch - Al Quoz Cloud Kitchen</strong> delivers shatter-crisp chicken classics, loaded sides, and crowd-ready group boxes engineered to stay hot and crunchy until the last bite.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a href="#contact" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-crunch-400 to-crunch-500 text-slateDark-950 font-extrabold text-base shadow-xl shadow-amber-500/25 hover:brightness-110 active:scale-[0.99] transition-all">
+                <span>Order or Inquire Now</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#menu-highlights" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl glass-card text-white font-bold text-base hover:border-crunch-400/50 transition-all">
+                <span>Explore Menu Highlights</span>
+              </a>
+            </div>
+
+            <!-- Key Highlights Bar -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-xl">
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-crunch-400">100%</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Double-Crisp Cooked to Order</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-white">20 Min</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Al Quoz &amp; Nearby Dispatch</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-crunch-400">10–150+</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Event &amp; Studio Bulk Packs</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 3D-Layered Featured Dish Showcase Card -->
+          <div class="lg:col-span-5 perspective-stage reveal">
+            <div class="tilt-card relative rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-slateDark-800 via-slateDark-900 to-slateDark-950 border border-crunch-400/25 shadow-2xl shadow-black/70">
+              
+              <!-- Top Floating 3D Layer -->
+              <div class="tilt-layer-top flex items-center justify-between gap-3 mb-6">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-crunch-500/20 border border-crunch-400/35 text-crunch-300 text-xs font-extrabold uppercase tracking-wider">
+                  Featured House Drop
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-bold">
+                  Vented Crisp-Lock Box
+                </span>
+              </div>
+
+              <!-- Mid 3D Floating Dish Card -->
+              <div class="tilt-layer-mid rounded-2xl bg-slate-50 text-slateDark-950 p-5 sm:p-6 shadow-2xl">
+                <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
+                  <div>
+                    <p class="text-xs font-extrabold uppercase tracking-wider text-crunch-600">No. 1 Al Quoz Bestseller</p>
+                    <h2 class="text-xl font-black text-slateDark-950 mt-0.5">The Golden Crrrunch Tower Box</h2>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-slateDark-900 text-crunch-400 flex items-center justify-center shrink-0 shadow-md">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Layered Dish Breakdown -->
+                <div class="space-y-3 my-4">
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-slateDark-950">Buttermilk Double-Crunch Fillet</p>
+                      <p class="text-xs text-slate-500">Brioche bun, smoky honey-chili glaze &amp; house slaw</p>
+                    </div>
+                    <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800">Signature</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-slateDark-950">3-Piece Spiced Tenders</p>
+                      <p class="text-xs text-slate-500">Hand-breaded tenders with roasted garlic aioli</p>
+                    </div>
+                    <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-slate-100 text-slateDark-800">Extra Crisp</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-slateDark-950">Seasoned Waffle Fries &amp; Dip</p>
+                      <p class="text-xs text-slate-500">Golden lattice fries dusted with smoky paprika salt</p>
+                    </div>
+                    <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800">Hot Side</span>
+                  </div>
+                </div>
+
+                <div class="pt-2 flex items-center justify-between text-xs font-bold text-slate-600">
+                  <span>Al Quoz Ind.third Kitchen</span>
+                  <a href="#contact" class="text-crunch-700 hover:text-crunch-600 underline underline-offset-4">Order This Box &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Base Layer Footer Strip -->
+              <div class="mt-5 flex items-center justify-between text-xs text-slate-400 px-1">
+                <span>Steam-Release Packaging</span>
+                <span class="text-crunch-400 font-bold">Freshly Fried Upon Order</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Menu Highlights Grid -->
+    <section id="menu-highlights" class="py-16 sm:py-24 border-t border-white/10 bg-slateDark-900/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-crunch-400">Menu Highlights</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">
+            Engineered for Maximum Crunch &amp; Flavor
+          </h2>
+          <p class="text-slate-300 mt-3 text-base sm:text-lg">
+            Whether you are grabbing a solo lunch in Al Quoz or ordering platters for an entire studio crew, every item is fried fresh and packed to stay crisp.
+          </p>
+        </div>
+
+        <!-- 3-Column 3D Tilt Menu Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 perspective-stage">
+          
+          <!-- Card 1: Signature Crunch Classics -->
+          <article class="tilt-card reveal rounded-3xl glass-card p-7 sm:p-8 shadow-2xl flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crunch-400 to-crunch-600 text-slateDark-950 flex items-center justify-center shadow-lg shadow-amber-500/20 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-crunch-400">House Favorites</span>
+              <h3 class="text-2xl font-black text-white mt-1">Signature Crunch Classics</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Our flagship golden-fried chicken sandwiches, Nashville-spiced crunch burgers, and hand-breaded tenders glazed in bold house sauces.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>Classic Golden Crunch Burger &amp; Brioche</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>Honey-Chili &amp; Nashville Hot Tenders</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>Crispy Chicken Wrap &amp; Jalapeño Melt</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#contact" class="inline-flex items-center gap-2 text-sm font-extrabold text-crunch-400 hover:text-crunch-300 transition-colors">
+                <span>Order Crunch Classics</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Sides & Combos -->
+          <article class="tilt-card reveal rounded-3xl glass-card p-7 sm:p-8 shadow-2xl border-2 border-crunch-400/50 flex flex-col justify-between relative">
+            <div class="tilt-layer-top absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-crunch-400 to-crunch-500 text-slateDark-950 text-xs font-black uppercase tracking-wider shadow-md">
+              Top Value
+            </div>
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-slateDark-950 border border-crunch-400/40 text-crunch-400 flex items-center justify-center shadow-lg mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-crunch-400">Complete Meals</span>
+              <h3 class="text-2xl font-black text-white mt-1">Sides &amp; Combos</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Pair any crunch main with seasoned waffle fries, loaded cheese-and-jalapeño fries, crispy onion rings, and signature dipping sauces.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>Solo &amp; Duo Crunch Meal Boxes</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>Loaded Crrrunch Fries &amp; Mac Bites</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>6 House Dipping Sauces &amp; Chilled Drinks</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#contact" class="inline-flex items-center gap-2 text-sm font-extrabold text-crunch-400 hover:text-crunch-300 transition-colors">
+                <span>Build Your Combo</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: Event & Bulk Packs -->
+          <article id="group-orders" class="tilt-card reveal rounded-3xl glass-card p-7 sm:p-8 shadow-2xl flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crunch-400 to-crunch-600 text-slateDark-950 flex items-center justify-center shadow-lg shadow-amber-500/20 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-crunch-400">Studios, Offices &amp; Gatherings</span>
+              <h3 class="text-2xl font-black text-white mt-1">Event &amp; Bulk Packs</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                High-volume crunch platters, slider party boxes, and individually packed lunch bundles built for Al Quoz production crews, offices, and events.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>24-Piece &amp; 48-Piece Tender Party Boxes</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>Custom Slider &amp; Wing Platter Bundles</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-crunch-400"></span>
+                  <span>Scheduled Drop-Offs Across Dubai</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#contact" class="inline-flex items-center gap-2 text-sm font-extrabold text-crunch-400 hover:text-crunch-300 transition-colors">
+                <span>Request Group &amp; Bulk Quote</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Al Quoz Kitchen Setup & Fast Delivery Highlights -->
+    <section id="al-quoz-kitchen" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl glass-card p-8 sm:p-12 lg:p-14 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            <div class="lg:col-span-6 space-y-5">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-crunch-500/20 border border-crunch-400/35 text-crunch-300 text-xs font-extrabold uppercase tracking-wider">
+                Al Quoz Hub Advantage
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-black text-white leading-tight">
+                Positioned in the Heart of Al Quoz Ind.third
+              </h2>
+              <p class="text-slate-300 text-base leading-relaxed">
+                Operating <strong class="text-white">inside Smart cloud kitchen, park infront of cafe rider - Al Quoz Ind.third - Al Quoz - Dubai</strong> allows us to cook-to-order and dispatch rapidly across Al Quoz creative districts, Sheikh Zayed Road, Business Bay, and surrounding Dubai neighborhoods.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-slateDark-950/75 border border-white/10">
+                  <p class="text-crunch-400 font-extrabold text-sm">Crisp-Vent Packaging</p>
+                  <p class="text-xs text-slate-300 mt-1">Breathable thermal boxes prevent steam buildup so fried coatings stay crunchy.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slateDark-950/75 border border-white/10">
+                  <p class="text-crunch-400 font-extrabold text-sm">Easy Rider &amp; Pickup Access</p>
+                  <p class="text-xs text-slate-300 mt-1">Located directly in front of Cafe Rider parking for zero-delay dispatch.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slateDark-950/75 border border-white/10">
+                  <p class="text-crunch-400 font-extrabold text-sm">Small-Batch Frying</p>
+                  <p class="text-xs text-slate-300 mt-1">Every order hits the fryer only when confirmed—never pre-cooked or reheated.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slateDark-950/75 border border-white/10">
+                  <p class="text-crunch-400 font-extrabold text-sm">Crew &amp; Studio Friendly</p>
+                  <p class="text-xs text-slate-300 mt-1">Fast bulk turnaround for shoots, warehouse teams, and weekend gatherings.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Delivery Speed & Location Card -->
+            <div class="lg:col-span-6">
+              <div class="rounded-2xl bg-slateDark-950/90 border border-white/10 p-6 sm:p-8 space-y-6">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                  <div>
+                    <h3 class="text-lg font-extrabold text-white">Rapid Delivery Corridors</h3>
+                    <p class="text-xs text-slate-400">Dispatched from Al Quoz Ind.third, Dubai</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-crunch-500/20 text-crunch-300 text-xs font-extrabold">Hot &amp; Crispy</span>
+                </div>
+
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between text-sm font-bold mb-1.5">
+                      <span class="text-white">Al Quoz Industrial 1, 2, 3 &amp; 4</span>
+                      <span class="text-crunch-400">15 – 20 mins</span>
+                    </div>
+                    <div class="w-full h-2.5 rounded-full bg-slateDark-800 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-crunch-400 to-crunch-600 rounded-full" style="width: 96%;"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-bold mb-1.5">
+                      <span class="text-white">Alserkal Avenue &amp; Sheikh Zayed Rd</span>
+                      <span class="text-crunch-400">18 – 25 mins</span>
+                    </div>
+                    <div class="w-full h-2.5 rounded-full bg-slateDark-800 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-crunch-400 to-crunch-600 rounded-full" style="width: 90%;"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-bold mb-1.5">
+                      <span class="text-white">Business Bay &amp; Downtown Dubai</span>
+                      <span class="text-crunch-400">22 – 30 mins</span>
+                    </div>
+                    <div class="w-full h-2.5 rounded-full bg-slateDark-800 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-crunch-400 to-crunch-600 rounded-full" style="width: 82%;"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-bold mb-1.5">
+                      <span class="text-white">Al Barsha &amp; Umm Suqeim</span>
+                      <span class="text-crunch-400">25 – 35 mins</span>
+                    </div>
+                    <div class="w-full h-2.5 rounded-full bg-slateDark-800 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-crunch-400 to-crunch-600 rounded-full" style="width: 76%;"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-crunch-500/10 border border-crunch-400/25 flex items-center justify-between gap-4">
+                  <p class="text-xs sm:text-sm text-slate-200 font-medium">
+                    Ordering for a team lunch or weekend party in Dubai?
+                  </p>
+                  <a href="#contact" class="shrink-0 px-4 py-2 rounded-xl bg-crunch-400 text-slateDark-950 font-extrabold text-xs hover:bg-crunch-300 transition-colors">
+                    Pre-Order
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Order / Inquiry Form -->
+    <section id="contact" class="py-16 sm:py-24 border-t border-white/10 bg-slateDark-900/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Kitchen Address & Direct Info -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-crunch-400">Direct Kitchen Order Desk</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white">
+              Order Fresh or Book a Group Pack
+            </h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Send your meal order, group platter inquiry, or scheduled delivery request directly to <strong class="text-white">Crrrunch - Al Quoz Cloud Kitchen</strong>. Our kitchen team will confirm your order and dispatch timing promptly.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <div class="flex items-start gap-4 p-4 rounded-2xl glass-card">
+                <div class="w-11 h-11 rounded-xl bg-crunch-500/20 border border-crunch-400/35 text-crunch-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-extrabold text-white">Cloud Kitchen Address</h3>
+                  <p class="text-sm text-slate-300 mt-0.5">
+                    inside Smart cloud kitchen, park infront of cafe rider - Al Quoz Ind.third - Al Quoz - Dubai - United Arab Emirates
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-2xl glass-card">
+                <div class="w-11 h-11 rounded-xl bg-crunch-500/20 border border-crunch-400/35 text-crunch-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-extrabold text-white">Daily Fryer &amp; Dispatch Hours</h3>
+                  <p class="text-sm text-slate-300 mt-0.5">
+                    Open Daily: 11:00 AM – 1:00 AM (Advance group orders accepted anytime)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Form Card -->
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-3xl bg-slate-50 text-slateDark-950 p-6 sm:p-10 shadow-2xl border border-white">
+              
+              <form id="crrrunch-form" class="space-y-5" novalidate>
+                <div class="border-b border-slate-200 pb-4">
+                  <h3 class="text-2xl font-black text-slateDark-950">Send Order or Group Inquiry</h3>
+                  <p class="text-sm text-slate-500 mt-1">Select your pack type and enter your details for fast confirmation from Al Quoz.</p>
+                </div>
+
+                <!-- Order Type Selector -->
+                <div>
+                  <label class="block text-xs font-extrabold uppercase tracking-wider text-slate-600 mb-2">Order Category</label>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="pack-selector">
+                    <button type="button" data-pack="Signature Crunch Classics" class="pack-btn px-3.5 py-3 rounded-xl text-xs font-extrabold border-2 border-crunch-500 bg-amber-50 text-slateDark-950 transition-all">
+                      Crunch Classics
+                    </button>
+                    <button type="button" data-pack="Sides & Combos" class="pack-btn px-3.5 py-3 rounded-xl text-xs font-extrabold border border-slate-300 bg-white text-slate-700 hover:border-crunch-400 transition-all">
+                      Sides &amp; Combos
+                    </button>
+                    <button type="button" data-pack="Event & Bulk Pack" class="pack-btn px-3.5 py-3 rounded-xl text-xs font-extrabold border border-slate-300 bg-white text-slate-700 hover:border-crunch-400 transition-all">
+                      Event &amp; Bulk Pack
+                    </button>
+                  </div>
+                  <input type="hidden" id="selected-pack" name="orderCategory" value="Signature Crunch Classics" />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="customer-name" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Your Name *</label>
+                    <input type="text" id="customer-name" name="customerName" required placeholder="e.g. Omar Al Hashimi" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateDark-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-crunch-500 focus:border-crunch-500" />
+                  </div>
+                  <div>
+                    <label for="customer-phone" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                    <input type="tel" id="customer-phone" name="customerPhone" required placeholder="e.g. +971 58 517 6262" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateDark-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-crunch-500 focus:border-crunch-500" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="delivery-location" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Delivery Area / Pickup</label>
+                    <input type="text" id="delivery-location" name="deliveryLocation" placeholder="e.g. Al Quoz Ind. 3 / Business Bay" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateDark-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-crunch-500 focus:border-crunch-500" />
+                  </div>
+                  <div>
+                    <label for="pack-size" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Order Size</label>
+                    <select id="pack-size" name="packSize" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateDark-950 text-sm focus:outline-none focus:ring-2 focus:ring-crunch-500 focus:border-crunch-500">
+                      <option value="1-4 Meals">1 – 4 Meals (Solo / Duo)</option>
+                      <option value="5-15 Meals">5 – 15 Meals (Team Lunch)</option>
+                      <option value="16-40 Meals">16 – 40 Meals (Studio / Office Pack)</option>
+                      <option value="40+ Meals">40+ Meals (Large Event Catering)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="order-details" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Items, Spice Level &amp; Timing Notes</label>
+                  <textarea id="order-details" name="orderDetails" rows="3" placeholder="Share your preferred burgers, tenders, spice levels, or scheduled delivery time..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slateDark-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-crunch-500 focus:border-crunch-500"></textarea>
+                </div>
+
+                <!-- Inline Validation Message -->
+                <p id="form-error-msg" class="hidden text-xs font-bold text-red-600 bg-red-50 border border-red-200 px-4 py-2.5 rounded-xl">
+                  Please provide your name and phone/WhatsApp number so our Al Quoz kitchen team can confirm your order.
+                </p>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-crunch-400 to-crunch-500 hover:brightness-105 text-slateDark-950 font-black text-base shadow-lg shadow-amber-500/25 transition-all active:scale-[0.99]">
+                  Submit to Crrrunch - Al Quoz Cloud Kitchen
+                </button>
+              </form>
+
+              <!-- Confirmation Feedback State -->
+              <div id="form-confirmation" class="hidden py-8 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto shadow-sm">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="space-y-2">
+                  <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold uppercase tracking-wider">
+                    Order / Inquiry Confirmed • Al Quoz Hub
+                  </span>
+                  <h3 class="text-2xl font-black text-slateDark-950">Thank You, <span id="confirmed-customer">Guest</span>!</h3>
+                  <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto">
+                    Your <strong id="confirmed-category" class="text-slateDark-950">Signature Crunch Classics</strong> request has been received by <strong class="text-slateDark-950">Crrrunch - Al Quoz Cloud Kitchen</strong>. Our kitchen crew will contact you shortly to confirm preparation and dispatch.
+                  </p>
+                </div>
+                <div class="pt-2">
+                  <button id="new-inquiry-btn" type="button" class="px-6 py-3 rounded-xl bg-slateDark-900 text-white text-sm font-extrabold hover:bg-slateDark-800 transition-colors">
+                    Place Another Order or Inquiry
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer with Exact Address & Single-Line Credit -->
+  <footer class="border-t border-white/10 bg-slateDark-950 pt-12 pb-8 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+        <div>
+          <span class="text-xl font-black text-white tracking-tight">Crrrunch - Al Quoz Cloud Kitchen</span>
+          <p class="text-sm text-slate-400 mt-1.5 max-w-xl">
+            inside Smart cloud kitchen, park infront of cafe rider - Al Quoz Ind.third - Al Quoz - Dubai - United Arab Emirates
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-sm font-medium text-slate-300">
+          <a href="#menu-highlights" class="hover:text-crunch-400 transition-colors">Menu Highlights</a>
+          <a href="#al-quoz-kitchen" class="hover:text-crunch-400 transition-colors">Al Quoz Kitchen</a>
+          <a href="#group-orders" class="hover:text-crunch-400 transition-colors">Group Orders</a>
+          <a href="#contact" class="hover:text-crunch-400 transition-colors">Contact</a>
+        </div>
+      </div>
+
+      <!-- Bottom Line Containing ONLY Designed by OneC Infinity -->
+      <div class="pt-6 text-center text-xs font-medium text-slate-400">
+        Designed by OneC Infinity
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mobile Navigation Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(anchor => {
+          anchor.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Subtle 3D Perspective Card Tilt on Hover
+      const tiltCards = document.querySelectorAll('.tilt-card');
+      tiltCards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          const rotateX = ((y - centerY) / centerY) * -5;
+          const rotateY = ((x - centerX) / centerX) * 5;
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+
+      // 3. Smooth Scroll Reveal Observer
+      const revealItems = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealItems.forEach(item => revealObserver.observe(item));
+
+      // 4. Order Category Selector Pills
+      const packBtns = document.querySelectorAll('.pack-btn');
+      const selectedPackInput = document.getElementById('selected-pack');
+      packBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          packBtns.forEach(b => {
+            b.classList.remove('border-2', 'border-crunch-500', 'bg-amber-50', 'text-slateDark-950');
+            b.classList.add('border', 'border-slate-300', 'bg-white', 'text-slate-700');
+          });
+          btn.classList.remove('border', 'border-slate-300', 'bg-white', 'text-slate-700');
+          btn.classList.add('border-2', 'border-crunch-500', 'bg-amber-50', 'text-slateDark-950');
+          if (selectedPackInput) {
+            selectedPackInput.value = btn.getAttribute('data-pack') || 'Signature Crunch Classics';
+          }
+        });
+      });
+
+      // 5. Interactive Order / Inquiry Form Submission
+      const crrrunchForm = document.getElementById('crrrunch-form');
+      const formConfirmation = document.getElementById('form-confirmation');
+      const formErrorMsg = document.getElementById('form-error-msg');
+      const confirmedCustomer = document.getElementById('confirmed-customer');
+      const confirmedCategory = document.getElementById('confirmed-category');
+      const newInquiryBtn = document.getElementById('new-inquiry-btn');
+
+      if (crrrunchForm && formConfirmation) {
+        crrrunchForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameVal = document.getElementById('customer-name').value.trim();
+          const phoneVal = document.getElementById('customer-phone').value.trim();
+          const categoryVal = selectedPackInput ? selectedPackInput.value : 'Signature Crunch Classics';
+
+          if (!nameVal || !phoneVal) {
+            formErrorMsg.classList.remove('hidden');
+            return;
+          }
+
+          formErrorMsg.classList.add('hidden');
+          confirmedCustomer.textContent = nameVal;
+          confirmedCategory.textContent = categoryVal;
+
+          crrrunchForm.classList.add('hidden');
+          formConfirmation.classList.remove('hidden');
+        });
+      }
+
+      if (newInquiryBtn && crrrunchForm && formConfirmation) {
+        newInquiryBtn.addEventListener('click', () => {
+          crrrunchForm.reset();
+          formConfirmation.classList.add('hidden');
+          crrrunchForm.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
